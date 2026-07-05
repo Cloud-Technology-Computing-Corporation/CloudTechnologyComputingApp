@@ -1,0 +1,110 @@
+[
+  {
+    "id": "seo-audit",
+    "title": "SEO Audit & Action Plan",
+    "subtitle": "48-hour turnaround",
+    "priceCents": 49900,
+    "currency": "USD",
+    "billingPeriod": "one-time",
+    "highlightPoints": [
+      "Technical + on-page audit",
+      "Keyword & content plan",
+      "Quick wins prioritized"
+    ],
+    "imageSystemName": "magnifyingglass.circle.fill",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": false,
+    "gallery": ["seo", "analytics"],
+    "category": "SEO"
+  },
+  {
+    "id": "managed-hosting",
+    "title": "Managed Cloud Hosting",
+    "subtitle": "SLA-backed support",
+    "priceCents": 29900,
+    "currency": "USD",
+    "billingPeriod": "per month",
+    "highlightPoints": [
+      "Monitoring & backups",
+      "Security patches",
+      "Performance tuning"
+    ],
+    "imageSystemName": "server.rack",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": true,
+    "gallery": ["server", "rack"],
+    "category": "Hosting"
+  },
+  {
+    "id": "custom-webapp",
+    "title": "Custom Web App Development",
+    "subtitle": "Tailored to your business",
+    "priceCents": 250000,
+    "currency": "USD",
+    "billingPeriod": "one-time",
+    "highlightPoints": [
+      "Full-stack development",
+      "Responsive + scalable",
+      "Cloud-ready architecture"
+    ],
+    "imageSystemName": "laptopcomputer",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": false,
+    "gallery": ["web", "apps"],
+    "category": "Development"
+  },
+  {
+    "id": "ai-chatbot",
+    "title": "AI Chatbot Integration",
+    "subtitle": "Powered by Gemini/Watson",
+    "priceCents": 120000,
+    "currency": "USD",
+    "billingPeriod": "one-time",
+    "highlightPoints": [
+      "Custom-trained AI",
+      "Seamless website integration",
+      "24/7 automated support"
+    ],
+    "imageSystemName": "bubble.left.and.bubble.right.fill",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": false,
+    "gallery": ["ai", "automation"],
+    "category": "AI"
+  },
+  {
+    "id": "cloud-migration",
+    "title": "Cloud Migration Services",
+    "subtitle": "AWS, Azure, IBM Cloud",
+    "priceCents": 150000,
+    "currency": "USD",
+    "billingPeriod": "one-time",
+    "highlightPoints": [
+      "Seamless migration",
+      "Downtime minimization",
+      "Post-migration support"
+    ],
+    "imageSystemName": "icloud.fill",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": false,
+    "gallery": ["cloud", "migration"],
+    "category": "Cloud"
+  },
+  {
+    "id": "digital-marketing",
+    "title": "Digital Marketing Campaign",
+    "subtitle": "Multi-platform strategy",
+    "priceCents": 89000,
+    "currency": "USD",
+    "billingPeriod": "per month",
+    "highlightPoints": [
+      "Google, Facebook, TikTok Ads",
+      "SEO + SEM integration",
+      "Performance reporting"
+    ],
+    "imageSystemName": "megaphone.fill",
+    "paymentLink": "https://www.cloudtechnologycomputing.com/",
+    "isSubscription": true,
+    "gallery": ["ads", "marketing"],
+    "category": "Marketing"
+  }
+]
